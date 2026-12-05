@@ -1,4 +1,4 @@
-# Luraph v14 / v15 / v15.1 Deobfuscator
+# Fast Luraph v15.1 Deobfuscator
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -86,6 +86,6 @@ The bundled Windows rebuild recovered 665 functions from the large fixture, with
 
 ## License and credits
 
-Project code is distributed under the [MIT License](LICENSE). The combined engine preserves the original copyright notice for caomod2077. The original README also credits serversadzzz.
+Project code is distributed under the [MIT License](LICENSE). The combined engine preserves the original copyright notice for caomod2077, also credits serversadzzz.
 
 See [third-party notices](THIRD-PARTY-NOTICES.md) for Luau, the Rust build, and the Unicode data. This project is independent of Luraph and Roblox.
