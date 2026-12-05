@@ -1,0 +1,16 @@
+{
+  "name": "luraph-v15-unified",
+  "version": "1.0.0",
+  "description": "Offline Luau analysis for Luraph v14, v15 and v15.1",
+  "main": "deob.js",
+  "bin": {
+    "deob": "./deob.js"
+  },
+  "scripts": {
+    "start": "node deob.js",
+    "test": "node tests/driver.js && python tests/test_datatypes.py && python tests/run_samples.py"
+  },
+  "keywords": ["luraph", "deobfuscator", "roblox", "luau"],
+  "license": "MIT",
+  "type": "commonjs"
+}
